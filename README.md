@@ -162,4 +162,6 @@ Notification is an abstract class because all channels share fields, a construct
 
 ## Use of AI
 
-I used Claude, an AI tool, to write the code, draft the README answers and give me the setup steps.
+## Use of AI
+
+I used Claude, an AI tool, for this assignment. Claude wrote the Java code, drafted the README answers and guided me through VS Code and GitHub. The compiler error messages shown here came from Claude's testing. I ran all four test programs on my own laptop, then committed and pushed the work to GitHub.
