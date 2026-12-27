@@ -160,7 +160,6 @@ Notification is abstract, so it cannot be instantiated. It has methods with no b
 
 Notification is an abstract class because all channels share fields, a constructor, getters and the send() method. Schedulable is an interface because it only describes an ability that some notifications have (SMS and email) and others do not (push). A class can extend only one class but can implement interfaces as well.
 
-## Use of AI
 
 ## Use of AI
 
